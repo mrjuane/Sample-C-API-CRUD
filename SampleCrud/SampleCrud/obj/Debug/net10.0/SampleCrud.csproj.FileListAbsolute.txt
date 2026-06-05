@@ -1,0 +1,11 @@
+C:\Users\Mr J\source\repos\SampleCrud\SampleCrud\bin\Debug\net10.0\SampleCrud.deps.json
+C:\Users\Mr J\source\repos\SampleCrud\SampleCrud\bin\Debug\net10.0\SampleCrud.dll
+C:\Users\Mr J\source\repos\SampleCrud\SampleCrud\bin\Debug\net10.0\SampleCrud.pdb
+C:\Users\Mr J\source\repos\SampleCrud\SampleCrud\obj\Debug\net10.0\SampleCrud.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mr J\source\repos\SampleCrud\SampleCrud\obj\Debug\net10.0\SampleCrud.AssemblyInfoInputs.cache
+C:\Users\Mr J\source\repos\SampleCrud\SampleCrud\obj\Debug\net10.0\SampleCrud.AssemblyInfo.cs
+C:\Users\Mr J\source\repos\SampleCrud\SampleCrud\obj\Debug\net10.0\SampleCrud.csproj.CoreCompileInputs.cache
+C:\Users\Mr J\source\repos\SampleCrud\SampleCrud\obj\Debug\net10.0\SampleCrud.dll
+C:\Users\Mr J\source\repos\SampleCrud\SampleCrud\obj\Debug\net10.0\refint\SampleCrud.dll
+C:\Users\Mr J\source\repos\SampleCrud\SampleCrud\obj\Debug\net10.0\SampleCrud.pdb
+C:\Users\Mr J\source\repos\SampleCrud\SampleCrud\obj\Debug\net10.0\ref\SampleCrud.dll

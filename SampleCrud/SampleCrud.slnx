@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SampleCrud/SampleCrud.csproj" />
+  <Project Path="SampleDbAPI/SampleDbAPI.csproj" />
+</Solution>
